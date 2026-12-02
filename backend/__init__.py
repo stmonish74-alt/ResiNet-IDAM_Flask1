@@ -1,1 +1,1 @@
-# ResiNet-IDAM backend package
+"""ResiNet-IDAM backend modules."""
